@@ -44,6 +44,7 @@ public class PacientesController {
             e.printStackTrace();
         }
     }
+    //Eliminar
     public void eliminar(int id){
         Connection con = conexion.getConexion();
 

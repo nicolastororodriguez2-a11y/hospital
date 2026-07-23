@@ -13,6 +13,7 @@ public class Paciente {
      private String eps;
      private String genero;
 
+     //Constructor
      public Paciente(int id_paciente, String nombre, String apellido, String documento, LocalDate fecha_nacimiento, String telefono, String direccion, String eps, String genero){
          this.id_paciente=id_paciente;
          this.nombre=nombre;
